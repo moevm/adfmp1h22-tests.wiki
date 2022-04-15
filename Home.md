@@ -20,6 +20,5 @@
 ***
 
 #Макет
-![model](https://user-images.githubusercontent.com/42902568/163600506-72b923cb-8c95-4fd6-b6df-7fc0e0fe4444.png)
-
+![model](https://user-images.githubusercontent.com/42902568/163600541-b0a3bb51-7e2d-4b4d-b29b-816eed3db2eb.png)
 
